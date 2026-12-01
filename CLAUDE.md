@@ -2,7 +2,7 @@
 
 - Units: mm.
 - Each project's `reference/` is its CP0 — never edit, move, or overwrite anything in it.
-- Approved versions are frozen as git tags `cp1`, `cp2`, … (only on my approval).
+- Approved versions are frozen as git tags `<project>-cp1`, `<project>-cp2`, … (e.g. `Cruise-control-button-box-cp1`) (only on my approval).
 - Every draft = last checkpoint + only the requested changes. Never carry over unapproved edits.
 - After each draft, report exactly what differs from the last checkpoint (feature, old → new value).
 - Do only what I ask. Suggest extras separately; don't apply them.
