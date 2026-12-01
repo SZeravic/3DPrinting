@@ -1,0 +1,21 @@
+# Slicer output
+*.gcode
+*.bgcode
+*.gco
+
+# CAD / editor backups and temp files
+*.bak
+*.tmp
+*~
+*.FCBak
+*.FCStd1
+~$*
+.~lock.*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local Claude settings
+.claude/settings.local.json
